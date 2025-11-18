@@ -3,7 +3,7 @@ session_start();
 
 class Database {
     private $host = "localhost";
-    private $db_name = "municipality_db";
+    private $db_name = "collabweb";
     private $username = "root";
     private $password = "";
     public $conn;
@@ -37,4 +37,5 @@ function redirectIfNotLogged() {
         exit();
     }
 }
+
 ?>
